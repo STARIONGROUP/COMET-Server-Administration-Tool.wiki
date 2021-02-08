@@ -17,4 +17,4 @@ If you are using a `migration.json` file to migrate from OCDT WSP you will need 
 8. Once successfully logged on the Migrate button will become enabled. Press it.
 9. A model validation dialog will appear with a table of all errors found in the source models. Press "Attempt Fix" to try to fix them before migration. Failing to do so, may produce errors on the target server in the process.
 10. Press Migrate to initiate the process.
-11. The process will begin and th emigrate button will become inactive. Depending on size and number of models this can take a long time. The Output text will indicate success or failure at the bottom and the Migrate button will become active again when the process is done. Avoid doing anything else while this is happening.
+11. The process will begin and the Migrate button will become inactive. Depending on size and number of models this can take a long time. The Output text will indicate success or failure at the bottom and the Migrate button will become active again when the process is done. Avoid doing anything else while this is happening.
