@@ -8,7 +8,9 @@ The tool does not require an installer. Simply unpack `CDP4-Server-Administratio
 
 ## Usage
 
-The SAT is comprised of a number of tools to be used for server administration all bundled into one user interface. The tools are:
+The SAT is comprised of a number of tools to be used for server administration all bundled into one user interface. Each tool has its own tab in the main user interface.
+
+The tools are:
 
 [Server Migration](Server_Migration)
 
