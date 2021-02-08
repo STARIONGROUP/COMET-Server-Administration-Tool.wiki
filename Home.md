@@ -14,7 +14,7 @@ The tools are:
 
 [Server Migration](Server_Migration)
 
-[Syncer](Sybcer)
+[Syncer](Syncer)
 
 [Stress Generator](Stress_Generator)
 
